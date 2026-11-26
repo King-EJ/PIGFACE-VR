@@ -1,8 +1,15 @@
 PIG FACE VR - v0.1.2
 ====================
 
+<img width="1024" height="1536" alt="PIGFACE In VR_ Industrial Nightmare" src="https://github.com/user-attachments/assets/dcbb1220-71fb-493b-8d80-4bd7e7ee7452" />
 
-CONTROLS (the VR controllers are a virtual Xbox 360 controller - ViGEmBus, the same driver Perished Truth VR uses)
+Install
+-
+unzip to game folder, only tested with virtual desktop XR
+
+**[Nefarius ViGEmBus](https://github.com/nefarius/ViGEmBus/releases) support - with the driver installed (ViGEmBusSetup_x64.msi in the zip) the VR
+        controllers are a real virtual Xbox 360 controller ([Controls] InputMethod = Auto / ViGEm / InputSystem).**
+
 -
   Left stick ............. walk (where you look)
   
