@@ -10,6 +10,7 @@ unzip to game folder, only tested with virtual desktop XR
 **[Nefarius ViGEmBus](https://github.com/nefarius/ViGEmBus/releases) support - with the driver installed (ViGEmBusSetup_x64.msi in the zip) the VR
         controllers are a real virtual Xbox 360 controller ([Controls] InputMethod = Auto / ViGEm / InputSystem).**
 
+VR controllers
 -
   Left stick ............. walk (where you look)
   
