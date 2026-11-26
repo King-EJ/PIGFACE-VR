@@ -20,7 +20,7 @@ VR controllers
   
   Triggers = LT (sprint)/ RT (fire) 
   
-  grips = LB (sprint)/ RB (aim)
+  grips = LB (?)/ RB (aim)
   
   Y tapped = Y (swap weapons)    
   
