@@ -52,7 +52,7 @@ Settings: BepInEx\config\pigface.vr.cfg (changes apply live) or the VR settings 
 Issues
 -
 - when crafting right controller moves HUD view but left stick move cursor and A to select
-- when using apartment laptop (jobs\store) walk all the way to it as close as you can press B and laser will appear you can click what you want, when on map hold RT and move left stick to the area you want then close Laptop reopen laptop and laser will work correct again
+- when using apartment laptop (jobs\store) walk all the way to it as close as you can press B and laser will appear you can click what you want map\store, when on map hold RT and move left stick to the area you want then close Laptop reopen laptop and laser will work correct again
 - picking up weapon might put weapon in wrong location kick (R3) is easy way to put it in correct position
 
 
