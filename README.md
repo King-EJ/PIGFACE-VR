@@ -22,9 +22,13 @@ VR controllers
   
   grips = LB (sprint)/ RB (aim)
   
-  Y tapped = Y    
+  Y tapped = Y (swap weapons)    
   
-  Y HELD 0.6 s = laser on / off
+  Y HELD 0.6 s = laser on / off (laser and dot)
+
+  B tapped = interact\reload
+
+  B hold = laser line toggle on / off (keep the dot)
   
   X + Y = Start
   
@@ -54,6 +58,9 @@ Issues
 - when crafting right controller moves HUD view but left stick move cursor and A to select
 - when using apartment laptop (jobs\store) walk all the way to it as close as you can press B and laser will appear you can click what you want map\store, when on map hold RT and move left stick to the area you want then close Laptop reopen laptop and laser will work correct again
 - picking up weapon might put weapon in wrong location kick (R3) is easy way to put it in correct position
+- some shadow issues
+- in apartment hands look stretched
+- 
 
 
 Disable: to disable Mod rename winhttp.dll to winhttp.dll.bak
